@@ -3,15 +3,17 @@
 ## Project Context
 
 - This repository hosts a personal portfolio built with Astro.
-- The portfolio showcases both technical and literary achievements of Lefteris Evangelinos, a full-stack developer and published fantasy author.
-- Featured projects include:
-  - **OmniSSH** – High-performance, privacy-first desktop workspace for SSH terminals, SFTP/SCP dual-pane file management, S3 cloud storage, and multi-source connection imports built with Tauri v2, Rust, and React 19.
-  - **Token Optimizer** – Intelligent MCP server that compresses verbose build, lint, and test diagnostics into compact, actionable verdicts for AI coding agents, slashing context token consumption.
-  - **Paseo Plugin Antigravity CLI** – Paseo provider plugin integrating Google's official Antigravity CLI (`agy`) over NDJSON streaming, enabling subagent orchestration, plan mode, interactive questions, and quota management.
-  - **NestJS Backend Template** – Production-ready NestJS template with JWT authentication, Swagger documentation, Prometheus metrics, Sentry error tracking, and comprehensive security features demonstrating modern backend architecture patterns.
-  - **Share the Ride** – Node.js + Express backend delivering REST and Socket.IO APIs for a carpooling platform.
-  - **ERT Game Web** – Full-stack multiplayer game application with Express.js backend and Vue 3 + TypeScript frontend, featuring real-time gameplay and admin controls.
-  - **Python Random Scripts** – a grab bag of automation and data-wrangling utilities written in Python.
+- The portfolio presents Lefteris Evangelinos, a Software Consultant & Engineer focused on agentic development, and a published fantasy author.
+- Positioning: judgment, not generation. Enterprise delivery is the foundation, agentic development the current focus; architecture and business decisions stay human.
+- Featured projects, in emphasis order:
+  - **OmniSSH** - Privacy-first desktop SSH workspace (Tauri v2, Rust, React). An actively developed fork of anySCP: say "develop and ship".
+  - **Leaf & Feather** - Editorial platform for the Greek editorial community, five apps in one TypeScript monorepo.
+  - **Aura Budget** - Shared household budget app. Independent product, never presented as part of Leaf & Feather.
+  - **MgTeam** - Team and project workspace.
+  - **Trash Bash** - Four-player real-time arena game with an authoritative server.
+  - **Token Optimizer** - MCP tooling, framed as an experiment. Low emphasis.
+  - **Ouride** - Earlier carpooling product. Short, legacy entry.
+- Content rules: never name clients or projects Lefteris does not own; keep release-pipeline and token-count details out of public copy; lead with outcomes and lessons.
 - The timeline page chronicles professional milestones, literary publications, and educational background from early years in Volos, Greece through present day.
 
 ## Coding Style Expectations

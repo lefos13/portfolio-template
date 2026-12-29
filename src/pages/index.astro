@@ -1,432 +1,569 @@
 ---
 import { Image } from "astro:assets";
+import Books from "../components/Books.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE_DESCRIPTION, SITE_TITLE, BASE_URI } from "../consts";
+import { SITE_DESCRIPTION, BASE_URI } from "../consts";
 import content from "../content.json";
-import { projects } from "../data/projects";
+import { projects, moreProjects } from "../data/projects";
 import { linkedIn, gitHub } from "../data/social";
 import avatarImage from "../assets/avatar.jpg";
+
+const { hero, approach, expertise, featuredProjects, contactCTA } = content.pages.home;
+const { literaryWork } = content.pages.about;
+const [lead, ...rest] = projects;
+const seconds = rest.slice(0, 2);
+const index = rest.slice(2);
+
+const chapters = [
+  { id: "approach", title: approach.title },
+  { id: "projects", title: featuredProjects.title },
+  { id: "expertise", title: expertise.title },
+  { id: "literary", title: literaryWork.title },
+  { id: "contact", title: contactCTA.title },
+];
 ---
 
-<BaseLayout title={SITE_TITLE} description={SITE_DESCRIPTION}>
-  <div class="home">
-    <section class="section hero">
-      <div class="container hero-container">
-        <div class="hero-grid">
-          <div class="hero-text">
-            <h1 class="hero-name">{content.pages.home.hero.name}</h1>
-            <p class="hero-tagline lead">{content.pages.home.hero.tagline}</p>
-            <p class="hero-bio">{content.pages.home.hero.bio}</p>
-            <div class="hero-ctas">
-              <a
-                href={linkedIn.href}
-                target="_blank"
-                rel="noopener"
-                class="btn btn--primary"
-              >LinkedIn Profile</a>
-              <a
-                href={gitHub.href}
-                target="_blank"
-                rel="noopener"
-                class="btn btn--ghost"
-              >GitHub</a>
-            </div>
+<BaseLayout title={`${hero.name} | Software Consultant & Engineer`} description={SITE_DESCRIPTION}>
+  <section class="section opening">
+    <div class="container opening-grid">
+      <h1>{hero.name.split(" ").map((word) => <span>{word} </span>)}</h1>
+      <Image
+        src={avatarImage}
+        alt="Lefteris Evangelinos"
+        width={720}
+        height={900}
+        loading="eager"
+        class="portrait"
+      />
+      <div class="intro">
+        <p class="tagline">{hero.tagline}</p>
+        <p class="bio">{hero.bio}</p>
+        <div class="actions">
+          <a href={linkedIn.href} target="_blank" rel="noopener" class="btn btn--primary">LinkedIn Profile</a>
+          <a href={gitHub.href} target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+        </div>
+      </div>
+      <nav class="contents" aria-label="Contents">
+        <ol>
+          {chapters.map((chapter) => (
+            <li><a href={`#${chapter.id}`}>{chapter.title}</a></li>
+          ))}
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section class="section" id="approach">
+    <div class="container">
+      <h2>{approach.title}</h2>
+      <p class="statement">{approach.statement}</p>
+      <ol class="points">
+        {approach.points.map((point) => (
+          <li>
+            <h3>{point.title}</h3>
+            <p>{point.content}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section theme-blue" id="projects">
+    <div class="container">
+      <div class="chapter-head">
+        <h2>{featuredProjects.title}</h2>
+        <p>{featuredProjects.note}</p>
+      </div>
+      <article class="lead-project">
+        <h3>{lead.title}</h3>
+        <div>
+          <p class="lead-description">{lead.description}</p>
+          <p class="stack">{lead.tags.join(" / ")}</p>
+          <a href={lead.href} class="btn btn--primary stretched" aria-label={`Learn More: ${lead.title}`}>Learn More</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section more-projects" aria-label="More projects">
+    <div class="container">
+      <div class="seconds">
+        {seconds.map((project) => (
+          <article>
+            <h3><a href={project.href} class="stretched">{project.title}</a></h3>
+            <p>{project.description}</p>
+            <p class="stack">{project.tags.join(" / ")}</p>
+          </article>
+        ))}
+      </div>
+      <ul class="project-index">
+        {index.map((project) => (
+          <li>
+            <h3><a href={project.href} class="stretched">{project.title}</a></h3>
+            <p>{project.description}</p>
+            <p class="stack">{project.tags.join(" / ")}</p>
+          </li>
+        ))}
+      </ul>
+      <div class="also">
+        <h3>{featuredProjects.moreTitle}</h3>
+        <ul>
+          {moreProjects.map((project) => (
+            <li>
+              <a href={project.href}>{project.title}</a>
+              <span>{project.description}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section theme-ink" id="expertise">
+    <div class="container expertise-grid">
+      <h2>{expertise.title}</h2>
+      <dl>
+        {expertise.categories.map((category) => (
+          <div>
+            <dt>{category.title}</dt>
+            {category.skills.map((skill) => <dd>{skill}</dd>)}
           </div>
-          <div class="hero-portrait">
-            <div class="hero-portrait-frame">
-              <Image
-                src={avatarImage}
-                alt="Lefteris Evangelinos"
-                width={280}
-                height={280}
-                loading="eager"
-                class="hero-avatar"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        ))}
+      </dl>
+    </div>
+  </section>
 
-    <section class="section expertise">
-      <div class="container">
-        <div class="section-header">
-          <h2>{content.pages.home.expertise.title}</h2>
+  <section class="section theme-amber" id="literary">
+    <div class="container">
+      <div class="literary-grid">
+        <div>
+          <h2>{literaryWork.title}</h2>
+          <p class="drop-cap">{literaryWork.description}</p>
+          <p>{literaryWork.content}</p>
+          <a href={`${BASE_URI}/about#literary`} class="btn btn--ghost">{literaryWork.publishedWorks.title}</a>
         </div>
-        <div class="skills-grid">
-          {
-            content.pages.home.expertise.categories.map((category) => (
-              <div class="card skill-category">
-                <h3 class="skill-category-title">{category.title}</h3>
-                <ul class="tag-list">
-                  {category.skills.map((skill) => (
-                    <li class="tag">{skill}</li>
-                  ))}
-                </ul>
-              </div>
-            ))
-          }
-        </div>
+        <img
+          src={`${BASE_URI}/images/literatureAvatar.jpeg`}
+          alt="Lefteris Evangelinos holding the anthology Echoes of a Lost Time and an award trophy"
+          width="710"
+          height="1263"
+          loading="lazy"
+        />
       </div>
-    </section>
+      <Books />
+    </div>
+  </section>
 
-    <section class="section featured-projects">
-      <div class="container">
-        <div class="section-header">
-          <h2>{content.pages.home.featuredProjects.title}</h2>
-          <p class="projects-note">
-            {content.pages.home.featuredProjects.note}
-          </p>
-        </div>
-        <div class="projects-grid">
-          {
-            projects.map((project, index) => (
-              <article
-                class:list={[
-                  "card",
-                  "card--interactive",
-                  "project-card",
-                  { "project-card--spotlight": index < 3 },
-                ]}
-              >
-                <h3 class="project-title">{project.title}</h3>
-                <p class="project-description">{project.description}</p>
-                <ul class="tag-list project-tags">
-                  {project.tags.map((tag) => (
-                    <li class="tag">{tag}</li>
-                  ))}
-                </ul>
-                <div class="project-footer">
-                  <a href={project.href} class="project-link text-link">
-                    Learn More →
-                  </a>
-                </div>
-              </article>
-            ))
-          }
-        </div>
+  <section class="section theme-blue" id="contact">
+    <div class="container closing">
+      <h2>{contactCTA.title}</h2>
+      <div>
+        <p>{contactCTA.description}</p>
+        <a href={`${BASE_URI}/about`} class="btn btn--primary">Get in Touch</a>
       </div>
-    </section>
-
-    <section class="section contact-section">
-      <div class="container">
-        <div class="contact-card">
-          <h2>{content.pages.home.contactCTA.title}</h2>
-          <p class="contact-description">
-            {content.pages.home.contactCTA.description}
-          </p>
-          <a href={`${BASE_URI}/about`} class="btn btn--primary">Get in Touch</a>
-        </div>
-      </div>
-    </section>
-  </div>
+    </div>
+  </section>
 </BaseLayout>
 
 <style>
-  /* Hero */
-  .hero {
-    padding-block: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+  /* Opening spread */
+  .opening {
+    padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) var(--space-7);
   }
 
-  .hero-grid {
+  .opening-grid {
     display: grid;
-    grid-template-columns: 1fr;
     gap: var(--space-6);
-    align-items: center;
   }
 
-  .hero-portrait {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  h1 {
+    margin: 0;
+    font-size: clamp(3rem, 14vw, 7.5rem);
+    line-height: 0.92;
+    letter-spacing: -0.04em;
   }
 
-  .hero-portrait-frame {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: var(--space-3);
-    border-radius: var(--radius-pill);
-    background: radial-gradient(
-      circle at 50% 50%,
-      var(--color-glow) 0%,
-      var(--color-glow-alt) 65%,
-      transparent 100%
-    );
-  }
-
-  .hero-avatar {
-    width: 140px;
-    height: 140px;
-    border-radius: var(--radius-pill);
-    object-fit: cover;
-    border: 2px solid var(--color-border-strong);
-    box-shadow: var(--shadow-md);
+  h1 span {
     display: block;
   }
 
-  .hero-name {
-    margin-bottom: var(--space-2);
+  .portrait {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 45% 30%;
   }
 
-  .hero-tagline {
-    font-size: var(--text-lg);
-    font-weight: 500;
+  .tagline {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-style: italic;
+    line-height: var(--leading-snug);
     color: var(--color-accent);
-    margin-bottom: var(--space-4);
   }
 
-  .hero-bio {
-    color: var(--color-text-muted);
-    font-size: var(--text-base);
-    line-height: var(--leading-normal);
-    max-width: 38rem;
-    margin-bottom: var(--space-6);
+  .bio {
+    max-width: 34rem;
+    margin-bottom: var(--space-5);
   }
 
-  .hero-ctas {
+  .actions {
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-3);
   }
 
-  @media (max-width: 1023px) {
-    .hero-portrait {
-      order: -1;
+  .contents ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--color-border-strong);
+  }
+
+  .contents li {
+    margin: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .contents a {
+    display: flex;
+    justify-content: space-between;
+    padding-block: var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  .contents a::after {
+    content: "\2193" / "";
+    font-family: var(--font-label);
+    color: var(--color-accent);
+  }
+
+  .contents a:hover {
+    color: var(--color-accent);
+  }
+
+  @media (min-width: 900px) {
+    .opening-grid {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(17rem, 24rem);
+      grid-template-rows: auto 1fr;
+      column-gap: var(--space-7);
     }
 
-    .hero-text {
-      text-align: center;
+    h1 {
+      grid-column: 1 / 3;
+      font-size: clamp(5rem, 9.2vw, 8.75rem);
     }
 
-    .hero-ctas {
-      justify-content: center;
+    .portrait {
+      grid-column: 3;
+      grid-row: 1 / 3;
+      height: 100%;
+      aspect-ratio: auto;
+      min-height: 34rem;
     }
 
-    .hero-bio {
-      margin-inline: auto;
+    .intro,
+    .contents {
+      align-self: end;
     }
   }
 
-  @media (min-width: 1024px) {
-    .hero-grid {
-      grid-template-columns: 1fr auto;
-      gap: var(--space-8);
-    }
-
-    .hero-avatar {
-      width: 280px;
-      height: 280px;
-    }
-
-    .hero-text {
-      text-align: left;
-    }
-
-    .hero-ctas {
-      justify-content: flex-start;
-    }
+  /* Chapter 1: approach */
+  .statement {
+    max-width: 24ch;
+    margin-block: var(--space-5) var(--space-8);
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-style: italic;
+    line-height: var(--leading-snug);
+    color: var(--color-accent);
   }
 
-  /* Expertise */
-  .skills-grid {
+  .points {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-5);
+    gap: var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 
-  @media (min-width: 768px) {
-    .skills-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: var(--space-6);
+  .points li {
+    margin: 0;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border-strong);
+  }
+
+  @media (min-width: 900px) {
+    .statement {
+      max-width: 30ch;
     }
-  }
 
-  @media (min-width: 1100px) {
-    .skills-grid {
+    .points {
       grid-template-columns: repeat(3, 1fr);
     }
   }
 
-  .skill-category {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .skill-category-title {
-    font-size: var(--text-xl);
-    margin-bottom: var(--space-4);
-    color: var(--color-heading);
-  }
-
-  /* Featured Projects */
-  .projects-note {
-    color: var(--color-text-muted);
-    font-size: var(--text-sm);
-    line-height: var(--leading-normal);
-    max-width: 48rem;
-  }
-
-  .projects-grid {
+  /* Chapter 2: shipped work */
+  .chapter-head {
     display: grid;
-    grid-template-columns: 1fr;
     gap: var(--space-5);
+    margin-bottom: var(--space-8);
   }
 
-  .project-card {
-    display: flex;
-    flex-direction: column;
+  .chapter-head h2,
+  .chapter-head p {
+    margin: 0;
   }
 
-  .project-title {
-    font-size: var(--text-xl);
-    margin-bottom: var(--space-3);
-    color: var(--color-heading);
-  }
-
-  .project-description {
+  .chapter-head p {
+    max-width: 60ch;
+    font-size: var(--text-sm);
     color: var(--color-text-muted);
-    font-size: var(--text-sm);
-    line-height: var(--leading-normal);
-    flex: 1;
-    margin-bottom: var(--space-4);
   }
 
-  .project-tags {
-    margin-bottom: var(--space-5);
+  .lead-project {
+    position: relative;
+    display: grid;
+    gap: var(--space-5);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border-strong);
   }
 
-  .project-footer {
-    margin-top: auto;
+  .lead-project h3 {
+    margin: 0;
+    font-size: clamp(3.5rem, 1rem + 9.6vw, 10rem);
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -0.05em;
   }
 
-  .project-link {
-    font-size: var(--text-sm);
-    font-weight: 600;
+  .lead-description {
+    font-size: var(--text-lg);
+    line-height: 1.45;
+  }
+
+  .stack {
+    font-family: var(--font-label);
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  .lead-project .btn {
+    margin-top: var(--space-3);
+  }
+
+  .seconds article,
+  .project-index li {
+    position: relative;
+  }
+
+  .seconds {
+    display: grid;
+    gap: var(--space-7);
+    margin-bottom: var(--space-8);
+  }
+
+  .seconds h3 {
+    font-size: var(--text-2xl);
+  }
+
+  .more-projects h3 a {
+    color: var(--color-heading);
+    text-decoration: none;
+  }
+
+  .more-projects article:hover h3 a,
+  .more-projects li:hover h3 a {
     color: var(--color-accent);
-  }
-
-  .project-link::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: var(--radius-lg);
-    z-index: 1;
-  }
-
-  .project-card:has(.project-link:focus-visible) {
-    outline: 2px solid var(--color-accent);
-    outline-offset: 3px;
-  }
-
-  .project-card:has(.project-link:focus-visible) .project-link {
-    outline: none;
-  }
-
-  .project-card:hover .project-link {
-    color: var(--color-accent-strong);
     text-decoration: underline;
+    text-decoration-thickness: 2px;
   }
 
-  @media (min-width: 768px) {
-    .projects-grid {
-      grid-template-columns: repeat(2, 1fr);
+  .project-index {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--color-border-strong);
+  }
+
+  .project-index li {
+    display: grid;
+    gap: var(--space-3);
+    margin: 0;
+    padding-block: var(--space-5);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .project-index h3,
+  .project-index p {
+    margin: 0;
+  }
+
+  .project-index p:not(.stack) {
+    font-size: var(--text-sm);
+  }
+
+  .also {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-7);
+    font-size: var(--text-sm);
+  }
+
+  .also h3 {
+    margin: 0;
+    font-size: var(--text-lg);
+  }
+
+  .also ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .also span {
+    color: var(--color-text-muted);
+  }
+
+  .also a::after {
+    content: ".";
+    display: inline-block;
+    color: var(--color-text-muted);
+  }
+
+  @media (min-width: 900px) {
+    .also {
+      grid-template-columns: 1fr 2.3fr;
       gap: var(--space-6);
     }
 
-    .project-card--spotlight:first-child {
-      grid-column: span 2;
+    .chapter-head {
+      grid-template-columns: 1.6fr 1fr;
+      align-items: end;
     }
 
-    /* After the full-width first card, cards pair up; stretch a trailing orphan. */
-    .project-card:last-child:nth-child(even) {
-      grid-column: span 2;
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .projects-grid {
-      grid-template-columns: repeat(6, 1fr);
+    .lead-project {
+      column-gap: var(--space-7);
+      grid-template-columns: 1.6fr 1fr;
+      align-items: end;
     }
 
-    .project-card {
-      grid-column: span 2;
+    .seconds {
+      grid-template-columns: 1.3fr 1fr;
+      gap: var(--space-8);
     }
 
-    /* Cards 4+ sit three per row; widen a short last row so it never leaves gaps. */
-    .project-card:nth-child(n + 4):nth-child(3n + 1):last-child {
-      grid-column: span 6;
-    }
-
-    .project-card:nth-child(n + 4):nth-child(3n + 1):nth-last-child(2),
-    .project-card:nth-child(n + 4):nth-child(3n + 2):last-child {
-      grid-column: span 3;
-    }
-
-    .project-card--spotlight {
-      grid-column: span 3;
-      border-color: var(--color-border-strong);
-    }
-
-    .project-card--spotlight .project-title {
-      font-size: var(--text-2xl);
-    }
-
-    .project-card--spotlight:first-child {
-      grid-column: span 6;
-      background: linear-gradient(
-        135deg,
-        var(--color-surface) 0%,
-        var(--color-bg-elevated) 100%
-      );
-    }
-
-    .project-card--spotlight:first-child .project-description {
-      font-size: var(--text-base);
-      max-width: 52rem;
+    .project-index li {
+      grid-template-columns: 1fr 1.5fr 0.8fr;
+      gap: var(--space-6);
+      align-items: baseline;
     }
   }
 
-  /* Contact CTA */
-  .contact-card {
-    position: relative;
-    text-align: center;
-    padding: clamp(2.5rem, 2rem + 3vw, 4.5rem) var(--space-5);
-    background: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: 0 0 50px var(--color-glow);
+  /* Chapter 3: expertise */
+  .expertise-grid {
+    display: grid;
+    gap: var(--space-7);
   }
 
-  .contact-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(
-      circle at 50% 0%,
-      var(--color-glow) 0%,
-      transparent 70%
-    );
-    pointer-events: none;
+  dl {
+    display: grid;
+    gap: var(--space-7);
+    margin: 0;
   }
 
-  .contact-card h2 {
-    position: relative;
-    margin-bottom: var(--space-3);
+  dt {
+    padding-bottom: var(--space-3);
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 700;
+    line-height: var(--leading-snug);
+    color: var(--color-heading);
+    border-bottom: 1px solid var(--color-border-strong);
   }
 
-  .contact-description {
-    position: relative;
-    color: var(--color-text-muted);
+  dd {
+    margin: 0;
+    padding-block: var(--space-3);
+    font-family: var(--font-label);
+    font-size: 0.875rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  @media (min-width: 720px) {
+    dl {
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-6);
+    }
+
+    dl > div {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-row: span 7;
+      row-gap: 0;
+    }
+
+    dl {
+      row-gap: 0;
+    }
+
+    dt {
+      align-content: end;
+    }
+  }
+
+  /* Chapter 4: literary work */
+  .literary-grid {
+    display: grid;
+    gap: var(--space-7);
+    margin-bottom: var(--space-8);
+  }
+
+  .literary-grid p {
+    max-width: 62ch;
+  }
+
+  .literary-grid .btn {
+    margin-top: var(--space-3);
+  }
+
+  .literary-grid img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 25%;
+  }
+
+  @media (min-width: 900px) {
+    .literary-grid {
+      grid-template-columns: 1.6fr 1fr;
+      align-items: end;
+    }
+  }
+
+  /* Closing */
+  .closing {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  .closing h2 {
+    margin: 0;
+    font-size: var(--text-4xl);
+    line-height: 0.95;
+  }
+
+  .closing p {
     font-size: var(--text-lg);
-    max-width: 42rem;
-    margin-inline: auto;
-    margin-bottom: var(--space-6);
+    line-height: 1.45;
   }
 
-  .contact-card .btn {
-    position: relative;
+  @media (min-width: 900px) {
+    .closing {
+      grid-template-columns: 1.6fr 1fr;
+      align-items: end;
+    }
   }
 </style>

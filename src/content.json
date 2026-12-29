@@ -3,128 +3,197 @@
     "home": {
       "hero": {
         "name": "Lefteris Evangelinos",
-        "tagline": "Full-Stack Developer & Software Engineer",
-        "bio": "Building scalable backend systems, real-time applications, and automation tools. Passionate about clean architecture, modern web technologies, and solving complex problems with elegant code."
+        "tagline": "Software Consultant & Engineer, focused on agentic development",
+        "bio": "Four years of end-to-end enterprise delivery taught me what production software needs. Today I build and ship real products with AI agents, inside architecture and guardrails I set myself."
       },
       "expertise": {
         "title": "Technical Expertise",
         "categories": [
           {
-            "title": "Backend Development",
+            "title": "Agentic Development",
             "skills": [
-              "Node.js & Express",
-              "NestJS & TypeScript",
-              "REST & WebSocket APIs",
-              "MySQL & Sequelize ORM",
-              "JWT Authentication",
-              "Real-time Systems (Socket.IO)"
+              "Agentic AI Development",
+              "Model Context Protocol (MCP)",
+              "AI Tooling",
+              "Guardrails & Human Review",
+              "Contract-first Workflows"
             ]
           },
           {
-            "title": "DevOps & Tools",
+            "title": "Architecture & Backend",
             "skills": [
-              "Git & Version Control",
-              "Redis Caching",
-              "Firebase Cloud Messaging",
-              "Prometheus & Sentry",
-              "Scheduled Jobs & Automation",
+              "Software Architecture",
+              "Node.js, NestJS & Fastify",
+              "PostgreSQL, MySQL & Prisma",
+              "REST & OpenAPI Contracts",
+              "Real-time Systems",
               "Docker & Deployment"
             ]
           },
           {
-            "title": "Languages & Frameworks",
+            "title": "Product Engineering",
             "skills": [
-              "JavaScript/Node.js",
-              "Python",
-              "Astro & Modern Web",
-              "Vue.js",
-              "SQL & Database Design"
+              "TypeScript",
+              "React & Next.js",
+              "Vue 3",
+              "React Native",
+              "Tauri & Rust",
+              "Three.js"
             ]
           }
         ]
       },
       "featuredProjects": {
-        "title": "Featured Projects",
-        "note": "Note: Due to confidentiality agreements with clients and employers, not all projects I've contributed to can be publicly shared. The projects showcased here represent a selection of my publicly available work that demonstrates my technical capabilities and approach to problem-solving.",
+        "title": "Shipped Work",
+        "note": "Client work stays confidential, so you won't find it named here. These are my own products and open-source tools.",
         "projects": [
           {
             "title": "OmniSSH",
             "slug": "omnissh",
-            "description": "High-performance, privacy-first desktop workspace for SSH terminals, SFTP/SCP dual-pane file management, S3 cloud storage, and multi-source connection imports. Built with Tauri v2, Rust, and React 19.",
-            "tags": ["Tauri v2", "Rust", "React 19", "SSH/SFTP", "xterm.js"]
+            "description": "A privacy-first desktop workspace for SSH. GPU-accelerated terminals, a file explorer that follows your shell, and encrypted sync through a server you own.",
+            "tags": [
+              "Tauri v2",
+              "Rust",
+              "React 19",
+              "WebGL"
+            ]
+          },
+          {
+            "title": "Leaf & Feather",
+            "slug": "leaf-and-feather",
+            "description": "An editorial platform for Greek authors, editors and publishers. It takes a manuscript from first draft to finished book, and every change stays the writer's decision.",
+            "tags": [
+              "TypeScript",
+              "Vue 3",
+              "React",
+              "Express",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "title": "Aura Budget",
+            "slug": "aura-budget",
+            "description": "A shared monthly budget for couples, families and flatmates, in English and Greek, with upcoming payments and savings goals in one place.",
+            "tags": [
+              "Next.js 16",
+              "Prisma",
+              "Android"
+            ]
+          },
+          {
+            "title": "MgTeam",
+            "slug": "mgteam",
+            "description": "A team workspace for projects, tasks, capacity and deadlines, with read-only previews for clients.",
+            "tags": [
+              "React",
+              "Fastify",
+              "Prisma",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "title": "Trash Bash",
+            "slug": "trash-bash",
+            "description": "A four-player arena party game that runs in the browser, with a server that is always right and bots that fill the empty seats.",
+            "tags": [
+              "Three.js",
+              "Node.js",
+              "WebSockets",
+              "Binary protocol"
+            ]
           },
           {
             "title": "Token Optimizer",
             "slug": "token-optimizer",
-            "description": "Intelligent MCP server that compresses verbose build, lint, and test diagnostics into compact, actionable verdicts for AI coding agents, slashing context token consumption.",
-            "tags": ["TypeScript", "MCP", "AI Tooling", "CLI Installer"]
+            "description": "An experiment in agent discipline: an MCP server that gives coding agents a short verdict instead of raw build and test logs.",
+            "tags": [
+              "TypeScript",
+              "MCP",
+              "AI Tooling"
+            ]
           },
+          {
+            "title": "Ouride",
+            "slug": "ouride",
+            "description": "An earlier carpooling product: rides, real-time chat and notifications for drivers and passengers.",
+            "tags": [
+              "Node.js",
+              "Socket.IO",
+              "MySQL"
+            ]
+          }
+        ],
+        "moreTitle": "Also open source",
+        "more": [
           {
             "title": "Paseo Antigravity CLI",
             "slug": "paseo-plugin-antigravity-cli",
-            "description": "Paseo provider plugin integrating Google's official Antigravity CLI (`agy`) over NDJSON streaming. Powers subagent orchestration, plan mode, interactive questions, and quota management.",
-            "tags": ["TypeScript", "Node.js", "Paseo", "Antigravity CLI", "Agentic AI"]
+            "description": "Runs Google's Antigravity CLI as an agent provider inside Paseo.",
+            "tags": [
+              "TypeScript",
+              "Agentic AI"
+            ]
           },
           {
             "title": "NestJS Backend Template",
-            "description": "Production-ready NestJS template with JWT authentication, Swagger documentation, Prometheus metrics, Sentry error tracking, and comprehensive security features. Built with TypeScript and modern best practices.",
-            "tags": ["NestJS", "TypeScript", "Prometheus", "Swagger"]
-          },
-          {
-            "title": "Share the Ride",
-            "description": "Production-ready carpooling platform backend with JWT authentication, real-time chat, notifications, and scheduled maintenance jobs. Built with Node.js, Express, and Socket.IO.",
-            "tags": ["Node.js", "Express", "Socket.IO", "MySQL"]
-          },
-          {
-            "title": "Web game",
-            "slug": "ert-game-web",
-            "description": "Real-time multiplayer game platform with Express.js backend and Vue 3 frontend. Features round-based gameplay, voting mechanics, admin dashboard, and comprehensive session management.",
-            "tags": ["Vue 3", "TypeScript", "Express", "Real-time"]
+            "slug": "nestjs-backend-template",
+            "description": "A NestJS starting point with authentication, API docs, metrics and error tracking.",
+            "tags": [
+              "NestJS",
+              "TypeScript"
+            ]
           },
           {
             "title": "Python Random Scripts",
-            "description": "Collection of automation utilities and data-wrangling tools showcasing Python best practices, CLI patterns, and practical problem-solving approaches.",
-            "tags": ["Python", "Automation", "CLI Tools", "Data Processing"]
-          },
-          {
-            "title": "SEO Optimizer",
-            "description": "Standalone desktop SEO analysis and optimization tool with 13 SEO rules, 17 mini-services for keyword analysis, readability scoring, and content optimization. Built with Electron, React, and SQLite.",
-            "tags": ["Electron", "React", "TypeScript", "SEO Analysis"]
-          },
-          {
-            "title": "Editopia",
-            "description": "Professional portfolio website for an editor, translator, and book reviewer. Modern, responsive design with Vue, optimized for SEO and showcasing editorial services.",
-            "tags": ["Vue", "TypeScript", "Portfolio", "SEO"]
-          },
-          {
-            "title": "Team Management",
-            "description": "Full-stack team tracking workspace with account isolation, project planning, task management, dashboards, calendar views, and secure email-based authentication flows.",
-            "tags": ["React", "Fastify", "Prisma", "PostgreSQL"]
+            "slug": "python-random-scripts",
+            "description": "Small automation and data-wrangling utilities.",
+            "tags": [
+              "Python",
+              "CLI"
+            ]
           }
         ]
       },
       "contactCTA": {
         "title": "Let's Build Something Together",
-        "description": "I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out."
+        "description": "Need an engineer who can own the architecture and put AI agents to work responsibly? I'd like to hear about it. And if you just want to say hi, that's fine too."
+      },
+      "approach": {
+        "title": "Judgment, Not Generation",
+        "statement": "Agents accelerate the execution. Architecture and business decisions stay human.",
+        "points": [
+          {
+            "title": "The foundation",
+            "content": "Hands-on enterprise delivery from requirements to production, across web and mobile. That experience decides what gets built and what gets rejected."
+          },
+          {
+            "title": "The focus",
+            "content": "I have followed AI development since its early days, so I know where it fails and how a developer should handle that. Clear contracts, small tasks, tests and human review keep agents useful."
+          },
+          {
+            "title": "The proof",
+            "content": "Products over prompts. The work below is live, open source or playable, so you can judge the result for yourself."
+          }
+        ]
       }
     },
     "about": {
       "whoIAm": {
         "title": "Who I Am",
-        "content": "I'm Lefteris Evangelinos, a full-stack developer and software engineer with a passion for building scalable systems and crafting immersive stories. Born in Volos, Greece, with roots in Lavkos and Argalasti in South Pelion, I've always been drawn to both the technical precision of code and the creative freedom of storytelling.",
-        "education": "I studied Computer Engineering at the University of West Attica, where I developed a strong foundation in software architecture, database design, and modern web technologies. My professional work focuses on backend development with Node.js and Express, real-time systems with Socket.IO, and creating intuitive user experiences with Vue.js and TypeScript.",
-        "philosophy": "Core Philosophy: Whether I'm architecting a backend API or developing a fantasy world, I believe in attention to detail, clear structure, and the power of well-crafted systems to create meaningful experiences."
+        "content": "I'm Lefteris Evangelinos, a software consultant and engineer, and a published fantasy author. I was born in Volos, Greece, with roots in Lavkos and Argalasti in South Pelion, and I've always been drawn to both the precision of code and the freedom of storytelling.",
+        "education": "I studied Informatics and Computer Engineering at the University of West Attica. Since then I've spent four years delivering enterprise software end to end, and that is the base for what I focus on now: building and shipping real products with AI agents, under architecture and guardrails that keep the result maintainable.",
+        "philosophy": "Agents can write the code. Deciding what is worth building, how it should fit together and when it is good enough is still my job."
       },
       "technicalJourney": {
-        "title": "Technical Journey",
-        "description": "My development work spans multiple domains, from carpooling platforms with multi-language support and real-time chat to multiplayer game applications with comprehensive admin dashboards. I'm particularly interested in:",
+        "title": "How I Work",
+        "description": "AI-assisted development is the next step on top of engineering experience, not a replacement for it. I've followed it from the early days, so I know its weaknesses and how a developer should handle them. In practice, that means:",
         "interests": [
-          "Backend Architecture: Building RESTful APIs, managing complex data flows, and ensuring system reliability through proper error handling and validation.",
-          "Real-time Systems: Implementing WebSocket communications, managing concurrent users, and creating responsive live experiences.",
-          "Modern Frontend: Crafting type-safe interfaces with Vue 3 and TypeScript, managing application state, and creating accessible user experiences.",
-          "DevOps & Automation: Writing deployment scripts, managing environments, and building tools that streamline development workflows."
+          "Architecture first: I set the boundaries, data model and trade-offs before an agent writes a line.",
+          "Contracts as guardrails: Shared schemas and contract tests catch a wrong assumption before it spreads through a system.",
+          "Small, reviewable steps: Each piece of work is scoped to one ticket and reviewed by a human before it counts as done.",
+          "Business judgment: What to build, what to leave out and when to stop are product decisions, and they stay with people."
         ],
-        "approach": "I approach every project as an opportunity to learn and refine my craft. From authentication flows and session management to notification systems and scheduled jobs, I'm constantly exploring ways to make systems more robust, maintainable, and user-friendly."
+        "approach": "At work I apply the same discipline to enterprise projects and to internal showcases of agentic workflows. In my own time I use it to ship products, because a working product is a better argument than a clever prompt."
       },
       "literaryWork": {
         "title": "Literary Work",
@@ -165,61 +234,85 @@
             "genres": "Epic Fantasy, Heroic Fantasy, Poetry",
             "themes": "Fate vs. free will, redemption, the cost of power, philosophical reflection"
           },
-          "goodreads": "I maintain an active presence on Goodreads, where I engage with the fantasy community, share reviews, and connect with fellow readers and writers. My current reading challenge for 2025 aims for 30 books, and I'm particularly enjoying Brandon Sanderson's Stormlight Archive series."
+          "goodreads": "I maintain an active presence on Goodreads, where I engage with the fantasy community, share reviews, and connect with fellow readers and writers."
         }
       },
       "bringingItTogether": {
         "title": "Bringing It All Together",
-        "content": "My dual passions for software development and storytelling inform each other in unexpected ways. The systematic thinking required for coding helps me structure complex narratives, while the creative freedom of writing keeps my problem-solving fresh and innovative.",
-        "approach": "Whether I'm debugging a WebSocket connection or developing a character arc, I approach each challenge with curiosity, discipline, and a commitment to craft. Both fields demand attention to detail, an understanding of structure, and the ability to create systems—whether they're software architectures or fictional worlds—that feel cohesive and alive.",
-        "invitation": "If you'd like to discuss technology, collaborate on a project, or talk about fantasy literature, I'd love to hear from you. Let's create something remarkable together."
+        "content": "Software and storytelling inform each other in ways I didn't expect. Structuring a system helps me hold a complex plot together, and writing keeps me asking who the work is for. Leaf & Feather is where the two meet: a platform for the Greek editorial community, built by someone who has been through the editing process as an author.",
+        "approach": "Whether I'm directing agents through a codebase or developing a character arc, the job is similar: set the rules of the world, stay consistent, and cut what doesn't belong.",
+        "invitation": "If you'd like to talk about agentic development, collaborate on a project, or discuss fantasy literature, I'd love to hear from you."
       }
     },
     "timeline": {
       "header": {
         "title": "My Journey",
-        "description": "Highlights from my software engineering career spanning consulting, product delivery, and hands-on development across web, mobile, and cloud projects."
+        "description": "From enterprise delivery to agentic development: the roles and products that shaped how I build software."
       },
       "milestones": [
         {
-          "year": "2025",
+          "year": "2023–now",
           "category": "Career",
-          "title": "Consultant & Software Engineer",
+          "title": "Software Consultant",
           "subtitle": "Cognity · Greece",
-          "description": "Drive cross-functional delivery squads that modernize telecom self-care experiences with Vue.js. Partner with product and security teams to launch a React Native mobile banking application with hardened authentication flows and compliance-first data handling.",
-          "tags": ["Vue.js", "React Native", "Mobile Security", "Consulting"]
+          "description": "End-to-end enterprise delivery for telecom and banking: customer portals, operational dashboards and mobile applications with strict security requirements. More recently, projects that put AI to use and internal showcases of disciplined agentic workflows.",
+          "tags": [
+            "Enterprise Delivery",
+            "Vue.js",
+            "React Native",
+            "Agentic Workflows"
+          ]
         },
         {
-          "year": "2024",
-          "category": "Product Delivery",
-          "title": "Secure Mobile Banking Rollout",
-          "subtitle": "Enterprise React Native Application",
-          "description": "Designed and implemented end-to-end mobile banking journeys, including secure session management, encrypted data flows, and compliance reporting. Coordinated with auditors to validate controls before production launch.",
-          "tags": ["React Native", "App Security", "CI/CD"]
+          "year": "2025–now",
+          "category": "Founder",
+          "title": "Founder & Lead Architect",
+          "subtitle": "Leaf & Feather · Self-employed",
+          "description": "An editorial platform for Greece's editorial community: five applications in one codebase. I own the product decisions and the architecture, and agents deliver ticket by ticket against shared API contracts, under human review.",
+          "tags": [
+            "Software Architecture",
+            "Agentic Development",
+            "TypeScript"
+          ]
         },
         {
-          "year": "2023",
-          "category": "Digital Platforms",
-          "title": "Telecom Experience Modernization",
-          "subtitle": "Customer Portals & Operations Dashboards",
-          "description": "Rebuilt telecom customer portals in Vue.js with modular UI components, caching strategies, and analytics instrumentation. Delivered operational dashboards that surface real-time KPIs for support teams and partners.",
-          "tags": ["Vue.js", "State Management", "Analytics"]
+          "year": "2025–now",
+          "category": "Independent Products",
+          "title": "Product Builder",
+          "subtitle": "Self-employed",
+          "description": "Independent products I develop and ship: OmniSSH, Aura Budget, MgTeam and Trash Bash. Each one tests how far agentic development can go when the architecture is sound.",
+          "tags": [
+            "Rust",
+            "Next.js",
+            "Real-time Systems",
+            "MCP"
+          ]
         },
         {
           "year": "2022",
           "category": "Startup Engineering",
-          "title": "Ouride Backend Evolution",
+          "title": "Ouride",
           "subtitle": "Co-founder & Back-end Developer",
-          "description": "Scaled Greece's leading carpooling service with Node.js microservices, JWT-based auth, WebSocket chat, Firebase push notifications, and automated scheduling for ride maintenance windows.",
-          "tags": ["Node.js", "WebSockets", "Firebase", "Startup"]
+          "description": "Built the backend of a carpooling product: authentication, real-time chat, push notifications and scheduled jobs.",
+          "tags": [
+            "Node.js",
+            "WebSockets",
+            "Firebase",
+            "Startup"
+          ]
         },
         {
           "year": "2021",
           "category": "Research & Delivery",
           "title": "Cloud Monitoring Platform",
           "subtitle": "Integrated Master's Thesis",
-          "description": "Built a Docker-based monitoring stack that ingests container logs, powers real-time streaming views, and visualizes health metrics through interactive dashboards. The work seeded follow-up theses within the department.",
-          "tags": ["Docker", "Log Analytics", "Real-time"]
+          "description": "Built a monitoring system for containers and their infrastructure, with live log streaming and dashboards.",
+          "tags": [
+            "Docker",
+            "Docker Swarm",
+            "Prometheus",
+            "Grafana"
+          ]
         },
         {
           "year": "2021",
@@ -227,15 +320,23 @@
           "title": "Web Developer · NetPlanet Greece",
           "subtitle": "E-commerce & Corporate Sites",
           "description": "Delivered responsive web experiences using modern JavaScript, ensuring accessibility and SEO alignment for marketing teams. Supported rapid landing page iterations and legacy CMS integrations.",
-          "tags": ["JavaScript", "Ionic", "CMS"]
+          "tags": [
+            "JavaScript",
+            "Ionic",
+            "CMS"
+          ]
         },
         {
-          "year": "2014-21",
+          "year": "2014–21",
           "category": "Education",
           "title": "Informatics & Computer Engineering",
           "subtitle": "University of West Attica · Integrated Master's",
           "description": "Completed software-focused studies covering algorithms, distributed systems, database design, and modern web technologies—laying the foundation for full-stack development and solution architecture.",
-          "tags": ["Software Engineering", "Distributed Systems", "Databases"]
+          "tags": [
+            "Software Engineering",
+            "Distributed Systems",
+            "Databases"
+          ]
         }
       ]
     },
@@ -287,9 +388,18 @@
         ],
         "whatIBuilt": "I created a comprehensive NestJS template that serves as a solid foundation for any backend service. It removes the boilerplate of setting up authentication, observability, security, and documentation so teams can focus on business logic from day one. The template emphasizes sensible defaults and production-grade patterns.",
         "metrics": [
-          { "value": "JWT", "label": "Auth built-in" },
-          { "value": "3 types", "label": "Health probes" },
-          { "value": "<30s", "label": "Setup to dev" }
+          {
+            "value": "JWT",
+            "label": "Auth built-in"
+          },
+          {
+            "value": "3 types",
+            "label": "Health probes"
+          },
+          {
+            "value": "<30s",
+            "label": "Setup to dev"
+          }
         ],
         "features": [
           "JWT-based authentication with guards and utilities for protected routes.",
@@ -313,83 +423,6 @@
         "outcome": "This template has been battle-tested across multiple projects and provides a strong foundation for building production services. It eliminates weeks of setup time, enforces best practices through automation, and gives teams immediate visibility into service health. The modular structure makes it easy to extend while maintaining consistency.",
         "cta": "Check out the template, read the comprehensive documentation, or use it as a starting point for your next backend service."
       },
-      "share-the-ride": {
-        "title": "Share the Ride Backend",
-        "description": "Share is the production-ready Node.js and Express service behind the \"Share the Ride\" carpooling platform, delivering secure REST and WebSocket experiences for riders and drivers.",
-        "highlights": [
-          {
-            "title": "Production Ready",
-            "content": "Multi-region deployments with environment-aware configuration, rate limiting, and zero-downtime releases keep commuter traffic flowing."
-          },
-          {
-            "title": "Secure by Design",
-            "content": "Tenant-aware JWT flows, audit trails, and encryption utilities give riders and drivers credible trust guarantees."
-          },
-          {
-            "title": "Observability",
-            "content": "Centralized logging, Grafana dashboards, and synthetic health probes surface issues long before users notice."
-          }
-        ],
-        "whatIBuilt": "I designed and implemented a layered backend that keeps the platform reliable and responsive. It orchestrates authentication, ride workflows, chat, notifications, and scheduled maintenance jobs while staying adaptable to feature requests from product and mobile teams.",
-        "metrics": [
-          { "value": "1k+", "label": "Rides posted" },
-          { "value": "<150ms", "label": "Median API response" },
-          { "value": "0 dn", "label": "During release" }
-        ],
-        "features": [
-          "JWT-secured APIs covering posts, interests, reviews, and rider onboarding.",
-          "Real-time Socket.IO messaging with optional AES encryption and Firebase fallback alerts.",
-          "Daily jobs that archive stale posts, refresh ride statistics, and prune expired conversations."
-        ],
-        "architecture": "The service follows a clear separation of concerns: Express routers feed thin controllers, business logic lives in domain services, and Sequelize modules handle data access for MySQL. Shared utilities cover localization, notifications, and encryption so each feature team has consistent building blocks.",
-        "stack": {
-          "core": "Node.js, Express 4, Socket.IO, Sequelize, MySQL",
-          "messagingAuth": "JWT, Firebase Cloud Messaging, Redis (optional), Nodemailer",
-          "operational": "node-schedule jobs, Docker-ready configuration, REST client collections"
-        },
-        "outcome": "Share has supported multi-language trip planning across web and mobile clients since launch. The backend scales comfortably on Node 16+, keeps ride data fresh with automated pruning, and provides a single source of truth for notifications and chat history.",
-        "cta": "Interested in the technical deep dive or API coverage? Let's chat about the architecture decisions and how they can translate to your next mobility project."
-      },
-      "ert-game-web": {
-        "title": "Web game",
-        "description": "A real-time multiplayer game platform where players submit answers, vote on responses, and compete for points. Built with Express.js, Vue 3, TypeScript, and featuring comprehensive admin controls and session management.",
-        "highlights": [
-          {
-            "title": "Party Ready",
-            "content": "Sessions spin up in seconds with QR join codes, responsive layouts, and soundtrack support for a couch-friendly trivia experience."
-          },
-          {
-            "title": "Host Controls",
-            "content": "Admins orchestrate rounds, tweak scoring, and broadcast announcements with guardrails for multiplayer fairness."
-          },
-          {
-            "title": "Analytics",
-            "content": "Game exports and dashboards track engagement, highlight best answers, and inform future content drops."
-          }
-        ],
-        "whatIBuilt": "Web Game is a complete full-stack application that demonstrates modern web development practices. The platform supports multiple players simultaneously, real-time game state management, and provides both player and administrator interfaces with distinct workflows.",
-        "metrics": [
-          { "value": "6+", "label": "Concurrent players per match" },
-          { "value": "99.9%", "label": "WebSocket uptime in tests" },
-          { "value": "10 min", "label": "Fresh install to first game" }
-        ],
-        "features": [
-          "Real-time multiplayer gameplay with round-based question-answer mechanics.",
-          "Dual-interface design: streamlined player view and comprehensive admin dashboard.",
-          "Session management with voting system, point tracking, and game history exports.",
-          "Automated installation scripts for Windows (PowerShell) and Linux/macOS (Bash).",
-          "RESTful API with health checks, CORS configuration, and proper error handling."
-        ],
-        "architecture": "The backend runs on Express.js with JSON file-based persistence for session data and round status. The Vue 3 frontend leverages TypeScript, Pinia state management, and modern Sass modules for styling. Component organization follows domain-driven principles, separating player, admin, and shared UI elements.",
-        "stack": {
-          "backend": "Node.js, Express, RESTful APIs, JSON persistence",
-          "frontend": "Vue 3, TypeScript, Vite, Pinia, Sass modules",
-          "devops": "Automated installers, environment detection, health checks"
-        },
-        "apiHighlights": "The server exposes comprehensive endpoints for session management, round status tracking, and player operations including joining, answering, voting, and point updates. All routes return consistent JSON responses with proper HTTP status codes.",
-        "outcome": "The application has been deployed and tested across different environments. The installer scripts detect IP addresses automatically and configure both server and client for immediate use. The architecture scales comfortably for local network gameplay and supports export functionality for game analytics.",
-        "cta": "Explore the repository, check out the component architecture, or run the game locally."
-      },
       "python-random-scripts": {
         "title": "Python Random Scripts",
         "description": "A living collection of small Python utilities where I explore everyday automation, quick data experiments, and CLI helpers. Each script solves a specific problem and doubles as a playground for sharpening language features and third-party packages.",
@@ -409,9 +442,18 @@
         ],
         "whatLivesInTheRepo": "The repository is intentionally eclectic: batch file renamers, API data fetchers, CSV cleaners, and shell-friendly tooling. It is where ideas start lightweight before they grow into standalone services or libraries.",
         "metrics": [
-          { "value": "10+", "label": "Scripts maintained" },
-          { "value": "5 min", "label": "Average setup time" },
-          { "value": "12", "label": "Libraries explored" }
+          {
+            "value": "10+",
+            "label": "Scripts maintained"
+          },
+          {
+            "value": "5 min",
+            "label": "Average setup time"
+          },
+          {
+            "value": "12",
+            "label": "Libraries explored"
+          }
         ],
         "features": [
           "Hands-on automation scripts for file management, notifications, and workflow shortcuts.",
@@ -421,178 +463,47 @@
         "whyItMatters": "Keeping a sandbox like this lets me iterate quickly, try new libraries, and carry working patterns into production projects. It also gives collaborators tangible, copy-ready snippets for their own use cases.",
         "cta": "Browse the scripts, star the repository, or open an issue with your own automation idea."
       },
-      "seo-optimizer": {
-        "title": "SEO Optimizer",
-        "description": "A standalone desktop SEO analysis and optimization tool built with Electron, React, and SQLite. Features comprehensive SEO analysis engine with 13 rules, 17 mini-services for keyword analysis, readability scoring, and content optimization.",
-        "highlights": [
-          {
-            "title": "Comprehensive Analysis",
-            "content": "13 SEO rules across 4 categories (meta, content, technical, readability) with weighted scoring system and letter grade assessment (A-F) for actionable insights."
-          },
-          {
-            "title": "17 Mini-Services",
-            "content": "Keyword services (density, long-tail generation, difficulty estimation, clustering, LSI), readability services (multi-formula scoring, improvement suggestions), and content optimization tools (structure analysis, link recommendations)."
-          },
-          {
-            "title": "Desktop Application",
-            "content": "Standalone Electron app with React frontend, SQLite database, secure IPC communication, and dark theme UI. Works offline with local data storage."
-          }
-        ],
-        "whatIBuilt": "I built a complete desktop SEO analysis tool that provides comprehensive on-page SEO auditing and optimization recommendations. The application combines multiple analysis engines into a unified interface, making it easy for content creators and SEO professionals to evaluate and improve their web content. Note: This project was an experimental implementation using AI-assisted coding techniques with minimal code review, serving as a learning exercise in rapid prototyping and exploring modern development workflows.",
-        "metrics": [
-          { "value": "13", "label": "SEO rules" },
-          { "value": "17", "label": "Mini-services" },
-          { "value": "2", "label": "Languages supported" }
-        ],
-        "features": [
-          "SEO analysis engine with 13 rules across meta tags, content quality, technical SEO, and readability.",
-          "Weighted scoring system (0-100%) with letter grade assessment (A-F) and detailed issue reporting.",
-          "Keyword density analyzer with real-time visualization and density tracking.",
-          "Long-tail keyword generator for discovering low-competition opportunities.",
-          "Keyword difficulty estimator and clustering tools for competitive analysis.",
-          "LSI keyword generator for finding semantically related terms.",
-          "Readability analysis with multiple formulas (Flesch Reading Ease, etc.) and grade level assessment.",
-          "Content structure analyzer for headings, paragraphs, lists, and media optimization.",
-          "Internal link recommender with anchor text analysis.",
-          "Content length optimizer with type-specific recommendations.",
-          "Content gap analyzer for topic coverage and depth analysis.",
-          "Competitive content analyzer to compare against top-ranking pages.",
-          "Multi-language support (English & Greek) with language-specific readability rules.",
-          "SQLite database for storing analysis history and reports.",
-          "Secure Electron architecture with context isolation and secure IPC communication."
-        ],
-        "architecture": "The application follows a three-process Electron architecture: main process handles database operations and SEO analysis logic, renderer process contains the React UI with component-based architecture, and preload script provides secure IPC bridge. The SEO analyzer module contains all analysis engines, while mini-services are organized into keyword, readability, and content optimization categories. SQLite stores analysis history and reports locally.",
-        "stack": {
-          "core": "Electron, React, TypeScript, SQLite",
-          "frontend": "React with SASS modules, dark theme UI, component-based architecture",
-          "backend": "Node.js, Electron main process, SQLite database, IPC handlers, SEO analyzer engine, HTML parser, keyword services, readability services, content services"
-        },
-        "devExperience": "The project includes comprehensive development tooling with webpack for bundling main, preload, and renderer processes separately. TypeScript strict mode ensures type safety, ESLint and Prettier maintain code quality, and Husky pre-commit hooks automate quality checks. The modular architecture allows easy extension of analysis rules and services.",
-        "outcome": "SEO Optimizer provides a complete desktop solution for SEO analysis without requiring internet connectivity or external services. The 17 mini-services cover the full spectrum of on-page SEO optimization, from keyword research to content structure analysis. The application has been refactored to use standardized component patterns, reducing boilerplate code by approximately 25-30% while maintaining all functionality.",
-        "cta": "Explore the repository, check out the comprehensive documentation, or use it to analyze and optimize your web content."
-      },
-      "editopia": {
-        "title": "Editopia",
-        "description": "A professional portfolio website crafted for an editor, translator, and book reviewer. Built with modern web technologies to showcase editorial expertise, translation services, and published works with elegant design and optimal performance.",
-        "highlights": [
-          {
-            "title": "Modern Stack",
-            "content": "Built with Vue.js for lightning-fast performance, TypeScript for type safety, and modern CSS techniques for a polished, responsive design across all devices."
-          },
-          {
-            "title": "SEO Optimized",
-            "content": "Comprehensive SEO implementation, optimized meta tags, structured data, and fast loading times to maximize visibility in search results."
-          },
-          {
-            "title": "Professional Showcase",
-            "content": "Clean, elegant design that highlights editorial services, translation portfolio, book reviews, and professional credentials in an engaging presentation."
-          }
-        ],
-        "whatIBuilt": "I designed and developed a complete professional portfolio website for an editor, translator, and book reviewer. The site serves as a digital business card and portfolio, showcasing editorial services, translation work, and published book reviews. The focus was on creating an elegant, fast-loading experience that reflects the professionalism of the editorial industry while being easy to maintain and update.",
-        "metrics": [
-          { "value": "100", "label": "Lighthouse Performance" },
-          { "value": "<1s", "label": "Load Time" },
-          { "value": "A+", "label": "SEO Score" }
-        ],
-        "features": [
-          "Responsive design optimized for desktop, tablet, and mobile viewing experiences.",
-          "Fast static site generation with Vue, vite-ssg for optimal performance and SEO.",
-          "Professional service showcase for editing, translation, and book review services.",
-          "Portfolio section highlighting completed editorial and translation projects.",
-          "Contact integration for potential clients to easily reach out.",
-          "Optimized images and assets for fast loading across all connection speeds.",
-          "Semantic HTML structure for accessibility and search engine optimization.",
-          "Modern typography and clean layout reflecting editorial professionalism."
-        ],
-        "architecture": "The website is built using Vue.js architecture with TypeScript for type safety. Static site generation ensures fast load times and excellent SEO performance. The design follows modern web standards with CSS custom properties for theming, responsive layouts using CSS Grid and Flexbox, and optimized asset delivery.",
-        "stack": {
-          "core": "Vue, TypeScript, HTML5, CSS3",
-          "styling": "Modern CSS with custom properties, responsive design, CSS Grid & Flexbox",
-          "deployment": "GitHub Pages, optimized static assets, automated builds"
-        },
-        "devExperience": "The project emphasizes maintainability with a clean component structure, making it easy to update content and add new portfolio items. TypeScript ensures type safety throughout the codebase, and the Vue build process optimizes all assets for production deployment.",
-        "outcome": "Editopia successfully launched as a professional online presence for editorial services. The fast-loading, SEO-optimized site provides an excellent foundation for attracting new clients and showcasing professional work in the publishing industry.",
-        "cta": "Visit the live website to see the portfolio in action and explore how modern web technologies can elevate professional service presentations."
-      },
-      "team-management": {
-        "title": "Team Management",
-        "description": "A cloud-hosted team tracking workspace built with React, Fastify, Prisma, and PostgreSQL. Each registered account owns an isolated environment for projects, team members, tasks, dashboards, and calendar planning.",
-        "highlights": [
-          {
-            "title": "Workspace Isolation",
-            "content": "Every account manages its own projects, members, tasks, dashboard, and calendar data without cross-account leakage."
-          },
-          {
-            "title": "Secure Account Flows",
-            "content": "Cookie-based sessions, email verification, and password reset flows use purpose-specific 6-digit OTPs delivered through SMTP."
-          },
-          {
-            "title": "Full-stack Delivery",
-            "content": "A shared TypeScript workspace keeps React client forms, Fastify APIs, Prisma persistence, and validation schemas aligned."
-          }
-        ],
-        "whatIBuilt": "I built a production-oriented team management tool for managers who need a practical workspace for project planning and task tracking. The application combines authenticated account ownership with structured project, member, task, dashboard, and calendar workflows so each manager can coordinate work from a single cloud-hosted interface.",
-        "metrics": [
-          { "value": "3", "label": "Workspace apps" },
-          { "value": "6-digit", "label": "Email OTP flows" },
-          { "value": "1", "label": "Isolated workspace per account" }
-        ],
-        "features": [
-          "Multi-account registration with email and password credentials.",
-          "Email verification through 6-digit OTP delivery over SMTP.",
-          "Forgot-password recovery with a separate purpose-based OTP flow.",
-          "Cookie-based authenticated sessions for browser-first usage.",
-          "Per-account isolation for projects, members, tasks, dashboard, and calendar data.",
-          "Manager-owned team member records for organizing work without requiring every member to sign in.",
-          "Project, task, dashboard, and calendar views built as a cohesive React workspace.",
-          "Shared DTOs and Zod validation schemas used by both the client and server.",
-          "Prisma migrations and PostgreSQL persistence for reliable relational data modeling.",
-          "Ubuntu production deployment script with Node.js, PostgreSQL, PM2, build, and migration steps."
-        ],
-        "architecture": "The workspace is split into a React client, a Fastify server, and a shared TypeScript package. Client flows use React Router, TanStack Query, React Hook Form, Mantine, and FullCalendar. The server exposes authenticated Fastify routes backed by Prisma Client and PostgreSQL, with Zod schemas and shared DTOs keeping request and response contracts consistent across the stack.",
-        "stack": {
-          "client": "React, Vite, React Router, TanStack Query, React Hook Form, Mantine, FullCalendar",
-          "server": "Fastify, Prisma Client, PostgreSQL, Zod, cookie-based sessions, SMTP email verification",
-          "platform": "TypeScript workspaces, shared DTO package, Prisma migrations, PM2 production process, Ubuntu deployment script"
-        },
-        "devExperience": "The monorepo provides workspace scripts for setup, development, builds, tests, linting, and strict TypeScript checks. Shared validation and DTO definitions reduce drift between the React client and Fastify server, while Prisma migrations make database setup and deployment repeatable.",
-        "outcome": "Team Management is deployed as a live cloud-hosted tool for organizing projects, team members, tasks, dashboard insights, and calendar planning under isolated manager accounts. The architecture keeps product workflows cohesive while preserving clear boundaries between UI state, API contracts, authentication, and persistence.",
-        "cta": "Visit the live Team Management application to see the workspace experience in production."
-      },
       "omnissh": {
         "title": "OmniSSH",
-        "description": "A high-performance, privacy-first desktop workspace that brings together GPU-accelerated SSH terminals, dual-pane SFTP/SCP file management, multi-cloud S3 storage, and universal connection imports. Built with Tauri v2, Rust, and React 19.",
+        "description": "A privacy-first desktop workspace for people who live in SSH: fast terminals, files that follow your shell, and encrypted sync through a server you own.",
         "highlights": [
           {
-            "title": "GPU Accelerated",
-            "content": "Terminal emulator powered by xterm.js and WebGL rendering with horizontal and vertical split panes, regex scrollback search, and ProxyJump bastion support."
+            "title": "Files follow the shell",
+            "content": "Change directory in the terminal and the linked file explorer moves with you, in real time."
           },
           {
-            "title": "OSC 7 Directory Sync",
-            "content": "Linked terminal explorer tracks shell working directory changes in real time over an isolated SSH channel, keeping remote files synced with zero manual refresh."
+            "title": "Sync without a cloud",
+            "content": "Hosts and settings sync between your machines through your own server, sealed with AES-256-GCM and Argon2id. The keys never leave your devices."
           },
           {
-            "title": "Zero-Cloud Privacy",
-            "content": "All host credentials, keys, and configurations are sealed inside native OS keychains (macOS, Windows, Linux) with zero telemetry and optional self-hosted encrypted dataset sync."
+            "title": "Terminals that keep up",
+            "content": "WebGL rendering, split panes across different hosts, and search through the scrollback."
           }
         ],
-        "whatIBuilt": "I developed a comprehensive remote infrastructure workspace combining terminal multiplexing, dual-pane SFTP/SCP file transfers, and multi-cloud object storage into a single desktop tool. Built on Tauri v2 and Rust, OmniSSH delivers native execution speed and minimal memory footprint while offering one-click connection migration from OpenSSH, MobaXterm, and local Termius databases.",
+        "whatIBuilt": "I develop and ship OmniSSH as an open-source desktop app for macOS, Windows and Linux. It brings terminals, file transfers, S3 storage and connection management into one place, without an account and without telemetry. It is the best single example of how I work with AI agents: a security-sensitive product in Rust and TypeScript, where the architecture has to be right before any code is generated.",
         "metrics": [
-          { "value": "Tauri v2", "label": "Native Rust runtime" },
-          { "value": "3 sources", "label": "Connection importers" },
-          { "value": "0 cloud", "label": "Local-first privacy" }
+          {
+            "value": "3 platforms",
+            "label": "macOS, Windows, Linux"
+          },
+          {
+            "value": "0 accounts",
+            "label": "No cloud, no telemetry"
+          },
+          {
+            "value": "MIT",
+            "label": "Open source"
+          }
         ],
         "features": [
-          "GPU-accelerated terminal emulation with xterm.js and WebGL rendering.",
-          "Horizontal and vertical split terminal panes with interactive regex scrollback search.",
-          "Live directory tracking (OSC 7) linking remote shell navigation with a docked file explorer.",
-          "Dual-pane SFTP and SCP file browser with conflict resolution and drag-and-drop transfers.",
-          "Multi-cloud S3 storage browser compatible with AWS, MinIO, Cloudflare R2, and DigitalOcean Spaces.",
-          "Universal connection importer supporting OpenSSH configs, MobaXterm sessions, and Termius LevelDB decryption.",
-          "Automated PPK-to-OpenSSH key conversion with passphrase support.",
-          "SSH port forwarding and tunneling management with local and remote redirection presets.",
-          "Dockable host monitoring cards for server health, Docker containers, and systemd services.",
-          "Self-hosted end-to-end encrypted dataset sync without external cloud accounts."
+          "Linked file explorer that follows the shell through OSC 7.",
+          "Self-hosted encrypted sync with roles, history and rollback.",
+          "Terminal split panes, including across different hosts.",
+          "Docked monitoring for containers, services and server health.",
+          "Dual-pane SFTP and SCP transfers, including directly between servers.",
+          "S3 browser for AWS, MinIO, Cloudflare R2 and others.",
+          "Import from OpenSSH, MobaXterm and Termius.",
+          "Port forwarding and reusable command snippets."
         ],
         "architecture": "OmniSSH is architected around Tauri v2 with an asynchronous Rust core handling SSH2 sessions, SFTP subsystems, cryptographic operations, and LevelDB decryption. The UI is built with React 19, TypeScript, and Tailwind CSS, utilizing xterm.js for high-speed terminal rendering. File transfers run over dedicated subsystem channels to prevent UI stalls or terminal latency.",
         "stack": {
@@ -600,17 +511,17 @@
           "backend": "Rust, Tauri v2, SSH2, SFTP Subsystem, Native Keychain APIs",
           "storagePlatforms": "AWS S3 / S3-compatible APIs, LevelDB, macOS Keychain, Linux Secret Service, Windows Credential Manager"
         },
-        "devExperience": "The codebase leverages Tauri v2's strict inter-process communication bridge, ensuring end-to-end type safety between Rust commands and React frontend state. Modular workspace components enable rapid iteration on terminal panels, connection managers, and storage explorers while automated linting and Rust test suites preserve application stability.",
-        "outcome": "OmniSSH provides developers and system administrators with a fast, privacy-focused alternative to commercial remote connection managers. It eliminates vendor lock-in through universal import tooling, avoids cloud subscription requirements, and delivers instantaneous desktop responsiveness.",
-        "cta": "Check out the OmniSSH repository, inspect the architecture, or download the application for macOS, Windows, and Linux."
+        "devExperience": "OmniSSH is an actively developed fork of anySCP, created by Nevil Macwan under the MIT License. The original gave it a strong base. The linked explorer, encrypted sync, connection importers and extended file transfers were added in OmniSSH.",
+        "outcome": "OmniSSH is released and in active development, with free downloads for all three platforms.",
+        "cta": "Read the source or download the latest release:"
       },
       "token-optimizer": {
         "title": "Token Optimizer",
-        "description": "An intelligent Model Context Protocol (MCP) server that runs build, lint, and test suites and compresses massive, noisy diagnostic output into compact, actionable verdicts for AI coding agents.",
+        "description": "An experiment in agent discipline: an MCP server that runs builds, linting and tests, then gives the coding agent a short verdict instead of the raw logs.",
         "highlights": [
           {
-            "title": "Context Slashing",
-            "content": "Transforms megabytes of repetitive compiler errors, lint warnings, and test logs into high-signal summaries, slashing context token consumption by up to 90%."
+            "title": "Verdicts, not logs",
+            "content": "The agent gets what failed and where. The full output stays on disk for when it is needed."
           },
           {
             "title": "Targeted Triage",
@@ -621,11 +532,20 @@
             "content": "Ships with an automated npx installer supporting Claude Code, Cursor, Codex, Antigravity, and OpenCode across Gateway, OpenRouter, and local LLM backends."
           }
         ],
-        "whatIBuilt": "I created Token Optimizer to solve one of the most expensive friction points in agentic coding: context bloat from verbose build and test logs. By acting as an MCP-compliant execution proxy, Token Optimizer intercepts diagnostic commands, stores raw logs locally in the workspace, and returns concise verdicts, regression checks, or failure triage summaries directly to the AI agent.",
+        "whatIBuilt": "I built Token Optimizer to answer a practical question: how much of what we send to a coding agent does it need? It sits between the agent and the project's commands, keeps the raw output locally, and returns only what helps with the next decision.",
         "metrics": [
-          { "value": "90%+", "label": "Context token savings" },
-          { "value": "5 clients", "label": "IDE & agent support" },
-          { "value": "1-cmd", "label": "Transactional installer" }
+          {
+            "value": "5 clients",
+            "label": "Editors and agents supported"
+          },
+          {
+            "value": "Local logs",
+            "label": "Full output stays on disk"
+          },
+          {
+            "value": "MCP",
+            "label": "Open protocol"
+          }
         ],
         "features": [
           "Compact test verdicts (run_test_verdict) summarizing passes, failures, and execution timings.",
@@ -645,7 +565,7 @@
           "integrations": "Claude Code, Antigravity, Cursor, Codex, OpenCode, OpenRouter, Local LLMs"
         },
         "devExperience": "The project includes a robust installer package with doctor, repair, and uninstall lifecycle commands that detect installed developer tools and safely write MCP configuration files. Strict TypeScript typing across MCP tool schemas ensures reliable tool calling and seamless integration with modern agent runtimes.",
-        "outcome": "Token Optimizer significantly reduces API token costs and prevents model context saturation during complex pair-programming workflows. By keeping terminal logs off the model's wire and presenting structured verdicts, coding agents resolve bugs faster and with greater accuracy.",
+        "outcome": "A focused context makes an agent easier to steer and its work easier to review.",
         "cta": "Install Token Optimizer in your coding agent, explore the tools, or check out the open-source GitHub repository."
       },
       "paseo-plugin-antigravity-cli": {
@@ -667,9 +587,18 @@
         ],
         "whatIBuilt": "I engineered the Antigravity CLI provider plugin for Paseo, enabling developers to harness Google's agentic coding CLI within a modern desktop UI. The plugin bridges Antigravity's stream-json protocol with Paseo's reactive timeline, adding support for subagent orchestration, custom plan mode reviews, interactive multi-choice question prompts, slash commands, and multi-account quota monitoring.",
         "metrics": [
-          { "value": "NDJSON", "label": "Stream protocol" },
-          { "value": "100%", "label": "Subagent tree tracking" },
-          { "value": "Multi", "label": "Account & quota switcher" }
+          {
+            "value": "NDJSON",
+            "label": "Stream protocol"
+          },
+          {
+            "value": "100%",
+            "label": "Subagent tree tracking"
+          },
+          {
+            "value": "Multi",
+            "label": "Account & quota switcher"
+          }
         ],
         "features": [
           "Turn execution and event streaming powered by Google's official Antigravity CLI (agy).",
@@ -691,6 +620,299 @@
         "devExperience": "Designed with resilience in mind, the plugin features robust process recovery, graceful signal termination, and comprehensive logging. Compatibility across npm and GitHub installation sources makes deploying and updating the plugin frictionless for Paseo users.",
         "outcome": "Paseo Antigravity CLI bridges the gap between Google's CLI-based coding agent and desktop IDE ergonomics. It gives developers complete visual oversight of complex agent workflows, plan validations, and subagent collaboration.",
         "cta": "Install the plugin via Paseo's plugin manager or visit the GitHub repository to view the full source code and documentation."
+      },
+      "leaf-and-feather": {
+        "title": "Leaf & Feather",
+        "description": "Φύλλο και Φτερό is a workspace for Greek authors, editors and publishers. It checks a manuscript, supports the editing, and prepares the finished book.",
+        "links": [
+          {
+            "label": "Visit lnf.gr",
+            "href": "https://lnf.gr/"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "Made for Greek prose",
+            "content": "The rules were written for Greek: missing accents, commonly confused words, and repetitions an ordinary spell checker does not notice."
+          },
+          {
+            "title": "The writer decides",
+            "content": "Every finding is a suggestion to accept or refuse. A deliberate repetition or a character who speaks badly stays exactly as written."
+          },
+          {
+            "title": "Draft to print",
+            "content": "Writing, editorial review and production share one place, ending in EPUB and print-ready PDF."
+          }
+        ],
+        "whatIBuilt": "I founded Leaf & Feather and lead its architecture and product. It serves a community I belong to as a published author. The platform is the largest system I have built with AI agents, and the clearest test of how I work: I decide the product and the structure, agents do the execution, and nothing counts as done without human review.",
+        "metrics": [
+          {
+            "value": "5 apps",
+            "label": "One shared codebase"
+          },
+          {
+            "value": "1 contract",
+            "label": "Between the API and every client"
+          },
+          {
+            "value": "Greek",
+            "label": "Rules written for the language"
+          }
+        ],
+        "features": [
+          "Checks a full Word manuscript for spelling, accents, confused words and repetitions.",
+          "Returns the corrected Word file with its formatting intact, plus a PDF report that explains every finding.",
+          "Karl, an AI assistant that gives a second opinion on doubtful cases and never changes the text by itself.",
+          "A manuscript workspace with chapters, comments, suggestions and invited editors or readers.",
+          "Export to EPUB 3 and print PDF.",
+          "The Quill, a magazine for readers and writers.",
+          "A Word add-in and a Chrome extension, both coming soon."
+        ],
+        "architecture": "One API holds the rules, accounts and manuscripts, and every client is a different place to use it: the public portal, the back office, the Word add-in and the Chrome extension. The API's Zod schemas are the single source of truth, and the types used by the clients are generated from them. If a change breaks the agreement, it fails early instead of surprising a user.",
+        "stack": [
+          {
+            "label": "Clients",
+            "text": "Vue 3, React, Tiptap, Office.js, Chrome Manifest V3"
+          },
+          {
+            "label": "API",
+            "text": "Express 5, Prisma, PostgreSQL, Zod, OpenAPI"
+          },
+          {
+            "label": "Workspace",
+            "text": "TypeScript monorepo, generated contract types"
+          }
+        ],
+        "outcome": "Leaf & Feather is live at lnf.gr, free to try, with plans for authors and editors. The lesson from building it: agents move quickly in a system with clear contracts, and cause damage quickly in one without them."
+      },
+      "aura-budget": {
+        "title": "Aura Budget",
+        "description": "A free budgeting app for households. Plan the month, track every expense, never miss a payment, and save for what is coming, together with the people you share money with.",
+        "links": [
+          {
+            "label": "Visit Aura Budget",
+            "href": "https://budget.lnf.gr/en"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "Know your pace",
+            "content": "One clear answer to the daily question: how much can we still spend this month, and are we ahead or behind?"
+          },
+          {
+            "title": "Budget together",
+            "content": "Owner, Member and Viewer roles let a couple, family or shared flat work from the same numbers."
+          },
+          {
+            "title": "No missed payments",
+            "content": "Bills and subscriptions sit in one calendar, and repeating ones schedule themselves."
+          }
+        ],
+        "whatIBuilt": "I designed and built Aura Budget as an independent product, on the web and Android. The difficult part of a budgeting app is agreement: every screen has to show the same figure for the same month, or people stop trusting it. I settled those rules first and let agents build within them.",
+        "metrics": [
+          {
+            "value": "2 languages",
+            "label": "English and Greek"
+          },
+          {
+            "value": "3 roles",
+            "label": "For shared budgets"
+          },
+          {
+            "value": "Web + Android",
+            "label": "One account, same numbers"
+          }
+        ],
+        "features": [
+          "Monthly budget with a daily pace and category limits.",
+          "Upcoming payments and subscriptions in a list or calendar.",
+          "Savings goals that can be linked to a planned expense.",
+          "Several shared budgets per person, with invitations by link or email.",
+          "Reports on trends across months.",
+          "An Android app that reads payment codes from a bill on the device, without uploading the photo."
+        ],
+        "architecture": "The web app and the Android app share one backend and one monthly summary, so no screen calculates money on its own. Amounts are handled in whole cents, and calendar dates follow a single rule across the product.",
+        "stack": [
+          {
+            "label": "Web",
+            "text": "Next.js 16, React, TypeScript"
+          },
+          {
+            "label": "Data",
+            "text": "Prisma, SQLite"
+          },
+          {
+            "label": "Mobile",
+            "text": "Android, on-device scanning with Google ML Kit"
+          }
+        ],
+        "outcome": "Aura Budget is live and free to use on the web. The Android app is in testing on Google Play."
+      },
+      "mgteam": {
+        "title": "MgTeam",
+        "description": "A workspace for managing projects, tasks and teams. It keeps ownership, workload and deadlines visible without the spreadsheet.",
+        "links": [
+          {
+            "label": "Visit MgTeam",
+            "href": "https://mgteam.lnf.gr/"
+          },
+          {
+            "label": "View Repository",
+            "href": "https://github.com/lefos13/Team-management"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "Work you can see",
+            "content": "Kanban boards, subtasks and a calendar show what is moving and what is stuck."
+          },
+          {
+            "title": "Balanced teams",
+            "content": "A capacity view shows who is overloaded before it becomes a problem."
+          },
+          {
+            "title": "Clients in the loop",
+            "content": "Read-only preview links share progress without giving away control."
+          }
+        ],
+        "whatIBuilt": "I built MgTeam for managers who need a practical place to plan projects and follow the work. Each account owns its own workspace of projects, members, tasks and calendar.",
+        "metrics": [
+          {
+            "value": "Live",
+            "label": "Free to use"
+          },
+          {
+            "value": "1 workspace",
+            "label": "Isolated for every account"
+          },
+          {
+            "value": "Shared types",
+            "label": "From database to screen"
+          }
+        ],
+        "features": [
+          "Projects, tasks and subtasks with several assignees.",
+          "Kanban board with defect flags.",
+          "Dashboard, calendar and capacity views.",
+          "Read-only previews for clients.",
+          "Email verification and password recovery with one-time codes."
+        ],
+        "architecture": "A React client and a Fastify server share one TypeScript package of schemas and types, so both sides agree on every request. Each account's data is kept separate at the server.",
+        "stack": [
+          {
+            "label": "Client",
+            "text": "React, Vite, TanStack Query, Mantine, FullCalendar"
+          },
+          {
+            "label": "Server",
+            "text": "Fastify, Prisma, PostgreSQL, Zod"
+          },
+          {
+            "label": "Shared",
+            "text": "TypeScript schemas and types"
+          }
+        ],
+        "outcome": "MgTeam is live and its source is public, so both the product and the way it is built can be inspected."
+      },
+      "trash-bash": {
+        "title": "Trash Bash",
+        "description": "A four-player arena party game for phones and desktop. Open a link, invite your friends, and let bots take the empty seats.",
+        "links": [
+          {
+            "label": "Play Trash Bash",
+            "href": "https://apps.lnf.gr/trash-bash/"
+          }
+        ],
+        "highlights": [
+          {
+            "title": "The server is right",
+            "content": "One authoritative server runs every match, so players cannot disagree about what happened."
+          },
+          {
+            "title": "Feels immediate",
+            "content": "The game predicts movement on your device and blends in corrections, so it stays responsive on a real connection."
+          },
+          {
+            "title": "Balance by evidence",
+            "content": "Bots play automated matches against each other to show when a character is too strong."
+          }
+        ],
+        "whatIBuilt": "I built Trash Bash to work on problems that business software rarely has. A real-time game leaves nowhere to hide: timing, networking and fairness all show within seconds. It was also a good test of agentic development beyond forms and databases.",
+        "metrics": [
+          {
+            "value": "4 players",
+            "label": "With bots for empty seats"
+          },
+          {
+            "value": "30 Hz",
+            "label": "Server simulation"
+          },
+          {
+            "value": "1 simulation",
+            "label": "Shared by server and client"
+          }
+        ],
+        "features": [
+          "Browser play on phone and desktop, with rooms joined by link or code.",
+          "Several arenas and game modes, including tournaments.",
+          "Characters with different strengths and matchups.",
+          "Bots with selectable difficulty.",
+          "A desktop version alongside the browser game."
+        ],
+        "architecture": "A deterministic simulation runs on the server, and the same code runs in each player's browser to predict what comes next. The two talk through a compact binary protocol over WebSockets.",
+        "stack": [
+          {
+            "label": "Client",
+            "text": "Three.js, TypeScript, Vite"
+          },
+          {
+            "label": "Server",
+            "text": "Node.js, WebSockets, custom binary protocol"
+          },
+          {
+            "label": "Quality",
+            "text": "Automated bot matches, unit and browser tests"
+          }
+        ],
+        "outcome": "Trash Bash is playable now in early access. It showed me that agents can work on demanding systems when the rules can be tested automatically."
+      },
+      "ouride": {
+        "title": "Ouride",
+        "description": "An earlier carpooling product that connected drivers and passengers. I was co-founder and back-end developer.",
+        "links": [],
+        "highlights": [
+          {
+            "title": "Shared rides",
+            "content": "Drivers post a route, passengers ask to join, and both review each other afterwards."
+          },
+          {
+            "title": "Real-time chat",
+            "content": "Riders arrange the details inside the app."
+          },
+          {
+            "title": "Two languages",
+            "content": "English and Greek throughout."
+          }
+        ],
+        "whatIBuilt": "I built the backend that ran the product: accounts, rides, requests, reviews, chat and notifications.",
+        "metrics": [],
+        "features": [
+          "Ride posts, requests and reviews.",
+          "Real-time messaging with push notifications.",
+          "Scheduled jobs that keep listings and statistics current."
+        ],
+        "architecture": "An Express service with separate layers for routing, business logic and data access, and Socket.IO for live conversations.",
+        "stack": [
+          {
+            "label": "Core",
+            "text": "Node.js, Express, Sequelize, MySQL"
+          },
+          {
+            "label": "Messaging",
+            "text": "Socket.IO, Firebase Cloud Messaging"
+          }
+        ],
+        "outcome": "Ouride is legacy work now, kept here as part of the path from back-end engineer to product owner."
       }
     }
   }

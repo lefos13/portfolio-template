@@ -33,9 +33,10 @@ const { title, description, image } = Astro.props;
     </main>
     <Footer />
     <script>
-      // Fade sections in as they enter the viewport. The first section is never hidden.
+      // Fade section content in as it enters the viewport; chapter backgrounds stay put.
+      // The first section is never hidden.
       if (document.documentElement.classList.contains("js-reveal")) {
-        const targets = [...document.querySelectorAll<HTMLElement>("main .section")].slice(1);
+        const targets = [...document.querySelectorAll<HTMLElement>("main .section > .container")].slice(1);
         const observer = new IntersectionObserver(
           (entries) => {
             for (const entry of entries) {

@@ -9,4 +9,9 @@ export default defineConfig({
 	site: 'https://lefos13.github.io',
 	base: '/portfolio-template',
 	integrations: [mdx(), sitemap()],
+	// Renamed project pages
+	redirects: {
+		'/projects/team-management': '/portfolio-template/projects/mgteam',
+		'/projects/share-the-ride': '/portfolio-template/projects/ouride',
+	},
 });
