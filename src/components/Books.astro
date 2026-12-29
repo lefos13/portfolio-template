@@ -1,0 +1,123 @@
+---
+// The trilogy as typographic covers. Shared by the home and about pages.
+import content from "../content.json";
+
+const { books } = content.pages.about.literaryWork.publishedWorks;
+---
+
+<ul class="books">
+  {
+    books.map((book) => (
+      <li>
+        <div class="cover">
+          <p class="cover-title" lang="el">{book.title}</p>
+          <p class="cover-author">Lefteris Evangelinos</p>
+        </div>
+        <p class="series">{book.series}</p>
+        <p class="rating">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+            <path d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7l-6.3 3.6 1.5-7.1L1.8 9.4 9 8.6z" />
+          </svg>
+          {book.rating.replace("⭐ ", "")}
+        </p>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .books {
+    display: grid;
+    gap: var(--space-6) var(--space-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .books li {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    grid-template-rows: 1fr auto;
+    column-gap: var(--space-4);
+    margin: 0;
+  }
+
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    aspect-ratio: 2 / 3;
+    grid-row: 1 / 3;
+    padding: var(--space-4);
+    color: #fffbeb;
+    background: #92400e;
+    border-left: 0.75rem solid #6b2d08;
+  }
+
+  li:nth-child(2) .cover {
+    color: #0f172a;
+    background: #f0a92e;
+    border-left-color: #c47d10;
+  }
+
+  li:nth-child(3) .cover {
+    background: #0f172a;
+    border-left-color: #334155;
+  }
+
+  .cover p {
+    margin: 0;
+  }
+
+  .cover-title {
+    /* Playfair ships a few stray Greek glyphs, so Greek titles name the full Greek face. */
+    font-family: var(--font-body);
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.12;
+    overflow-wrap: normal;
+  }
+
+  .cover-author,
+  .rating {
+    font-family: var(--font-label);
+    font-size: var(--text-xs);
+  }
+
+  .series {
+    align-self: end;
+    margin: 0 0 var(--space-1);
+    font-style: italic;
+  }
+
+  .rating {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+
+  .rating svg {
+    display: inline;
+    vertical-align: -0.1em;
+    color: var(--color-accent);
+  }
+
+  @media (min-width: 640px) {
+    .books {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .books li {
+      display: block;
+    }
+
+    .cover {
+      max-width: 20rem;
+      padding: clamp(1rem, 2vw, 1.5rem);
+      margin-bottom: var(--space-4);
+    }
+
+    .cover-title {
+      font-size: clamp(1.2rem, 0.5rem + 1.8vw, 2.125rem);
+    }
+  }
+</style>

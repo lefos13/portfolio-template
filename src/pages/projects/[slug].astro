@@ -1,0 +1,71 @@
+---
+// Projects whose copy carries `links` render from content.json alone.
+// Older projects keep their own page file next to this one.
+import content from "../../content.json";
+import ProjectLayout from "../../components/ProjectLayout.astro";
+import BubbleGrid from "../../components/BubbleGrid.astro";
+import Bubble from "../../components/Bubble.astro";
+import MetricGrid from "../../components/MetricGrid.astro";
+import Metric from "../../components/Metric.astro";
+import StackGrid from "../../components/StackGrid.astro";
+
+export function getStaticPaths() {
+  return Object.entries(content.pages.projects).flatMap(([slug, project]) =>
+    "links" in project ? [{ params: { slug }, props: { project } }] : [],
+  );
+}
+
+const { project } = Astro.props;
+const [primary, ...others] = project.links;
+---
+
+<ProjectLayout
+  title={project.title}
+  description={project.description}
+  repoUrl={primary?.href}
+  ctaLabel={primary?.label}
+>
+  <BubbleGrid ariaLabel={`${project.title} highlights`}>
+    {project.highlights.map((highlight) => (
+      <Bubble title={highlight.title}>{highlight.content}</Bubble>
+    ))}
+  </BubbleGrid>
+
+  <h2>What I Built</h2>
+  <p>{project.whatIBuilt}</p>
+
+  {project.metrics.length > 0 && (
+    <MetricGrid>
+      {project.metrics.map((metric) => <Metric value={metric.value} label={metric.label} />)}
+    </MetricGrid>
+  )}
+
+  <h3 id="features">Key Features</h3>
+  <ul>
+    {project.features.map((feature) => <li>{feature}</li>)}
+  </ul>
+
+  <h3>Architecture</h3>
+  <p>{project.architecture}</p>
+
+  <h3>Stack at a Glance</h3>
+  <StackGrid>
+    {project.stack.map((group) => (
+      <div>
+        <h4>{group.label}</h4>
+        <p>{group.text}</p>
+      </div>
+    ))}
+  </StackGrid>
+
+  <h3>Outcome</h3>
+  <p>{project.outcome}</p>
+
+  {others.length > 0 && (
+    <div class="project-links">
+      {others.map((link) => (
+        <a href={link.href} target="_blank" rel="noopener" class="btn btn--ghost">{link.label}</a>
+      ))}
+    </div>
+  )}
+</ProjectLayout>

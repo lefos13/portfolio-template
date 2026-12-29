@@ -1,4 +1,5 @@
 ---
+import Books from "../components/Books.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { BASE_URI } from "../consts";
 import content from "../content.json";
@@ -9,7 +10,7 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
 
 <BaseLayout
   title="About Me"
-  description="Full-stack developer, software engineer, and fantasy author"
+  description="Software consultant and engineer focused on agentic development, and published fantasy author"
 >
   <section class="section about-hero">
     <div class="container about-hero__container">
@@ -29,22 +30,22 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
   </section>
 
   <section class="section">
-    <div class="container about-body">
+    <div class="container spread">
       <h2>{whoIAm.title}</h2>
-      <p>{whoIAm.content}</p>
-      <p>{whoIAm.education}</p>
-      <div class="callout about-philosophy">
-        <strong>{whoIAm.philosophy}</strong>
+      <div class="columns">
+        <p class="drop-cap">{whoIAm.content}</p>
+        <p>{whoIAm.education}</p>
       </div>
+      <blockquote>{whoIAm.philosophy}</blockquote>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section theme-blue">
     <div class="container about-body">
       <h2>{technicalJourney.title}</h2>
       <img
         src={`${BASE_URI}/images/codingAvatar.jpg`}
-        alt="Coding workspace"
+        alt="Lefteris Evangelinos working at a laptop"
         width="947"
         height="1263"
         loading="lazy"
@@ -54,8 +55,9 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
       <ul class="interests-grid">
         {
           technicalJourney.interests.map((interest) => (
-            <li class="card interest-card">
-              <strong>{interest.split(":")[0]}:</strong> {interest.split(":")[1]}
+            <li>
+              <strong>{interest.split(":")[0]}</strong>
+              <span>{interest.split(":")[1]}</span>
             </li>
           ))
         }
@@ -64,33 +66,23 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
     </div>
   </section>
 
-  <section class="section section--literary">
+  <section class="section theme-amber" id="literary">
     <div class="container about-body">
       <h2>{literaryWork.title}</h2>
       <img
         src={`${BASE_URI}/images/literatureAvatar.jpeg`}
-        alt="Literary work"
+        alt="Lefteris Evangelinos holding the anthology Echoes of a Lost Time and an award trophy"
         width="710"
         height="1263"
         loading="lazy"
         class="literary-image"
       />
-      <p>{literaryWork.description}</p>
+      <p class="drop-cap">{literaryWork.description}</p>
       <p>{literaryWork.content}</p>
 
       <h3>Published Works</h3>
       <p>{literaryWork.publishedWorks.description}</p>
-      <div class="book-grid">
-        {
-          literaryWork.publishedWorks.books.map((book) => (
-            <article class="card book-card">
-              <div class="book-title">{book.title}</div>
-              <div class="book-series">{book.series}</div>
-              <div class="book-rating">{book.rating}</div>
-            </article>
-          ))
-        }
-      </div>
+      <div class="books-wrap"><Books /></div>
 
       <h3>Other Publications</h3>
       <p>
@@ -136,7 +128,7 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
     </div>
   </section>
 
-  <section class="section">
+  <section class="section theme-ink">
     <div class="container about-body">
       <h2>{bringingItTogether.title}</h2>
       <p>{bringingItTogether.content}</p>
@@ -166,163 +158,128 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
 </BaseLayout>
 
 <style>
+  .about-hero {
+    padding-block: var(--space-6) var(--space-7);
+  }
+
   .about-hero__container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    display: grid;
     gap: var(--space-6);
   }
 
-  @media (min-width: 768px) {
-    .about-hero__container {
-      flex-direction: row;
-      justify-content: space-between;
-      align-items: center;
-    }
-  }
-
   .about-hero__title {
-    margin-bottom: 0;
+    margin: 0;
+    font-size: clamp(4rem, 17vw, 15rem);
+    line-height: 0.85;
+    letter-spacing: -0.05em;
   }
 
   .about-hero__avatar {
     width: 100%;
-    max-width: 16rem;
-    height: auto;
-    aspect-ratio: 1 / 1;
+    max-width: 22rem;
+    aspect-ratio: 1;
     object-fit: cover;
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--color-border);
-    box-shadow: var(--shadow-md);
   }
 
-  .about-body > p {
-    max-width: 68ch;
+  @media (min-width: 900px) {
+    .about-hero__container {
+      grid-template-columns: 1fr minmax(16rem, 24rem);
+      align-items: end;
+    }
   }
 
-  .about-philosophy {
-    max-width: 68ch;
-    margin: var(--space-6) 0;
+  .columns p {
+    break-inside: avoid;
+  }
+
+  .spread blockquote {
+    margin-bottom: 0;
+    font-size: var(--text-2xl);
+  }
+
+  @media (min-width: 900px) {
+    .columns {
+      columns: 2;
+      column-gap: var(--space-7);
+    }
+  }
+
+  h2 {
+    margin-bottom: var(--space-6);
+  }
+
+  .about-body > p,
+  .about-body > ul:not(.interests-grid) {
+    max-width: 62ch;
   }
 
   .journey-image,
   .literary-image {
     width: 100%;
-    max-width: 32rem;
-    max-height: 24rem;
-    height: auto;
-    margin: var(--space-6) auto;
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--color-border);
-    box-shadow: var(--shadow-md);
+    max-height: 34rem;
+    margin-bottom: var(--space-6);
     object-fit: cover;
+    object-position: 50% 30%;
+  }
+
+  @media (min-width: 900px) {
+    .journey-image,
+    .literary-image {
+      float: right;
+      width: 36%;
+      max-height: none;
+      aspect-ratio: 4 / 5;
+      margin: 0 0 var(--space-6) var(--space-7);
+    }
   }
 
   .interests-grid {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-4);
     margin: var(--space-6) 0;
     padding: 0;
     list-style: none;
-    max-width: 56rem;
+    overflow: hidden;
+    border-top: 1px solid var(--color-border-strong);
   }
 
-  @media (min-width: 768px) {
-    .interests-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-
-  .interest-card {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    margin-top: 0 !important;
-  }
-
-  .interest-card strong {
-    color: var(--color-accent);
-    font-size: var(--text-base);
-  }
-
-  .section--literary {
-    background: var(--color-bg-elevated);
-  }
-
-  .book-grid {
+  .interests-grid li {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-5);
-    margin: var(--space-6) 0;
-  }
-
-  @media (min-width: 768px) {
-    .book-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
-
-  @media (min-width: 1280px) {
-    .book-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
-  }
-
-  .book-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: var(--space-3);
-    padding: var(--space-5);
-    border-left: 5px solid var(--color-accent);
-    background: var(--color-surface);
-    border-top: 1px solid var(--color-border);
-    border-right: 1px solid var(--color-border);
+    gap: var(--space-2);
+    margin: 0;
+    padding-block: var(--space-4);
     border-bottom: 1px solid var(--color-border);
-    border-radius: 0 var(--radius-md) var(--radius-md) 0;
-    transition:
-      transform var(--duration-fast) ease,
-      box-shadow var(--duration-fast) ease,
-      border-color var(--duration-fast) ease;
   }
 
-  .book-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
-  }
-
-  .book-title {
-    font-family: var(--font-serif);
-    font-weight: 600;
+  .interests-grid strong {
+    font-family: var(--font-heading);
     font-size: var(--text-lg);
-    color: var(--color-heading);
     line-height: var(--leading-snug);
-    word-break: normal;
-    overflow-wrap: break-word;
   }
 
-  .book-series {
+  .interests-grid span {
     font-size: var(--text-sm);
-    color: var(--color-text-muted);
-    font-style: italic;
   }
 
-  .book-rating {
-    font-size: var(--text-sm);
-    color: var(--color-accent);
-    margin-top: auto;
-    padding-top: var(--space-2);
+  @media (min-width: 1100px) {
+    .interests-grid li {
+      grid-template-columns: 14rem 1fr;
+      gap: var(--space-5);
+    }
+  }
+
+  h3 {
+    margin-top: var(--space-7);
+    font-size: var(--text-2xl);
+  }
+
+  .books-wrap {
+    clear: both;
+    padding-block: var(--space-5) var(--space-4);
   }
 
   .influences-callout {
-    max-width: 68ch;
+    max-width: 46rem;
     margin: var(--space-6) 0;
-    line-height: var(--leading-normal);
-  }
-
-  .influences-callout strong {
-    color: var(--color-heading);
   }
 
   .link-group {
@@ -334,9 +291,8 @@ const { whoIAm, technicalJourney, literaryWork, bringingItTogether } =
 
   .link-group .btn {
     max-width: 100%;
-    white-space: normal;
-    text-align: center;
-    line-height: var(--leading-snug);
     padding-block: var(--space-3);
+    line-height: var(--leading-snug);
+    text-align: center;
   }
 </style>
